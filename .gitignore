@@ -1,0 +1,27 @@
+﻿# Machines virtuelles
+*.vdi
+*.vhd
+*.vmdk
+*.ova
+*.ovf
+*.iso
+*.vbox
+*.vbox-prev
+Snapshots/
+Logs/
+
+# Informations sensibles
+secrets/
+*tsig*
+*.key
+*.pem
+*.p12
+*.secret
+*.ppk
+id_rsa
+id_ed25519
+
+# Fichiers temporaires
+*.old
+*.bak
+*.log
